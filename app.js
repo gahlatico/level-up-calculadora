@@ -6,7 +6,7 @@ const fields = [
   ["ag", "Taxa de agendamento", 0, 100, 1, 30, "%"],
   ["comp", "Taxa de comparecimento", 0, 100, 1, 65, "%"],
   ["conv", "Taxa de conversão", 0, 100, 1, 20, "%"],
-  ["ticket", "Ticket médio", 0, 300000, 500, 25000, "R$"],
+  ["ticket", "Ticket médio", 0, 10000000, 500, 25000, "R$"],
   ["margin", "% Lucro/Faturamento", 0, 100, 1, 0, "%"]
 ];
 const capacities = { sdrCapacity: 750, closerCapacity: 90 };
